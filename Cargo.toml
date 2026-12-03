@@ -97,6 +97,7 @@ features = ["use-defmt"]
 [workspace.dependencies.serde]
 version = "1.0.228"
 default-features = false
+features = ["derive"]
 
 [workspace.dependencies.static_cell]
 version = "2.1.1"
