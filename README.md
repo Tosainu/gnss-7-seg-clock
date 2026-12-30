@@ -36,6 +36,8 @@ Lastly, run the command below to build the firmware. You can find the ELF file `
 
 If the debug probe is attached to the board and [probe-rs][probe-rs] is installed on your PC, `cargo run` can be used to load firmware to the board.
 
+The debug header is `J3` on the [PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FTosainu%2Fgnss-7-seg-clock%2Fblob%2Fmain%2Fhardware%2Fgnss-7-seg-clock.kicad_pcb&view=pcb). Pin 1 is SWCLK, pin 2 is GND and pin 3 is SWDIO (labelled `SWD` on the [schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FTosainu%2Fgnss-7-seg-clock%2Fblob%2Fmain%2Fhardware%2Fgnss-7-seg-clock.kicad_sch&view=schematic)).
+
     $ cargo run --release
     
     # to run test apps in crates/gnss-7-seg-clock/examples/
