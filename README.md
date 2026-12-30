@@ -36,8 +36,6 @@ Lastly, run the command below to build the firmware. You can find the ELF file `
 
 If the debug probe is attached to the board and [probe-rs][probe-rs] is installed on your PC, `cargo run` can be used to load firmware to the board.
 
-The debug header is `J3` on the [PCB layout](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FTosainu%2Fgnss-7-seg-clock%2Fblob%2Fmain%2Fhardware%2Fgnss-7-seg-clock.kicad_pcb&view=pcb). Pin 1 is SWCLK, pin 2 is GND and pin 3 is SWDIO (labelled `SWD` on the [schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FTosainu%2Fgnss-7-seg-clock%2Fblob%2Fmain%2Fhardware%2Fgnss-7-seg-clock.kicad_sch&view=schematic)).
-
     $ cargo run --release
     
     # to run test apps in crates/gnss-7-seg-clock/examples/
@@ -49,6 +47,8 @@ The debug header is `J3` on the [PCB layout](https://ecadforge.app/?url=https%3A
 > I'm new to circuits and PCB designs. Any feedback and advice are welcome! (✿ゝ◡╹)ノ
 
 I designed the Rev.A board with KiCad v8.0.8 (Linux/macOS) and their official libraries. You can find the KiCad project files in the [`hardware/`](./hardware/) directory. You can also find the rendered schematic (PDF) and Gerber files on the [release page](https://github.com/Tosainu/gnss-7-seg-clock/releases/tag/hardware%2Frev-a).
+
+ECAD Forge · [GNSS clock schematic](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FTosainu%2Fgnss-7-seg-clock%2Fblob%2Fmain%2Fhardware%2Fgnss-7-seg-clock.kicad_sch&view=schematic) · [GNSS clock PCB](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FTosainu%2Fgnss-7-seg-clock%2Fblob%2Fmain%2Fhardware%2Fgnss-7-seg-clock.kicad_pcb&view=pcb)
 
 ![DSC_7465](https://github.com/user-attachments/assets/b8ba4ea2-d15b-40a8-b685-3bc720fe4624)
 
