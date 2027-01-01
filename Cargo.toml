@@ -56,7 +56,7 @@ features = [
 ]
 
 [workspace.dependencies.embassy-sync]
-version = "0.8.0"
+version = "0.9.0"
 features = ["defmt"]
 
 [workspace.dependencies.embassy-time]
@@ -67,7 +67,7 @@ features = [
 ]
 
 [workspace.dependencies.embassy-usb]
-version = "0.6.0"
+version = "0.7.0"
 default-features = false
 features = ["defmt"]
 
