@@ -1,4 +1,4 @@
-FROM ghcr.io/kicad/kicad:10.0.8@sha256:3f4a01786dfbe803a65f345c3342b765db9add913f5e9448f8356793714ddc34 AS kicad
+FROM ghcr.io/kicad/kicad:10.0.9@sha256:a76312572fee46b01e877c387935de542c5715d5c538ae7a6b3557663e92cc10 AS kicad
 WORKDIR /work
 
 
